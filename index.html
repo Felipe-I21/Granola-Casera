@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Granola Casera</title>
+  <style>
+    body {
+      font-family: Arial;
+      margin: 0;
+      text-align: center;
+    }
+    header, footer {
+      background-color: #8d6e63;
+      color: white;
+      padding: 15px;
+    }
+    header a {
+      color: white;
+    }
+    .portada {
+      background-color: #f5e6ca;
+      padding: 50px;
+    }
+    table {
+      margin: 0 auto;
+      border-collapse: collapse;
+    }
+    th, td {
+      border: 1px solid #8d6e63;
+      padding: 10px 20px;
+    }
+    th {
+      background-color: #f5e6ca;
+    }
+    button {
+      background-color: #8d6e63;
+      color: white;
+      padding: 10px 20px;
+      border: none;
+      cursor: pointer;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h2>Granola Casera</h2>
+    <a href="#menu">Ver menú</a>
+  </header>
+
+  <section class="portada">
+    <h1>Granola natural hecha en casa</h1>
+    <p>Ingredientes frescos y sin conservantes.</p>
+    <button onclick="pedir()">Haz tu pedido</button>
+    <p id="mensaje"></p>
+  </section>
+
+  <section id="menu">
+    <h2>Nuestro menú</h2>
+    <table>
+      <tr>
+        <th>Granola</th>
+        <th>Descripción</th>
+        <th>Precio</th>
+      </tr>
+      <tr>
+        <td>Tradicional</td>
+        <td>Avena, miel y almendras</td>
+        <td>$15.000</td>
+      </tr>
+      <tr>
+        <td>Frutos rojos</td>
+        <td>Avena, fresa y arándanos</td>
+        <td>$18.000</td>
+      </tr>
+      <tr>
+        <td>Chocolate</td>
+        <td>Avena, cacao y coco</td>
+        <td>$17.000</td>
+      </tr>
+    </table>
+  </section>
+
+  <section>
+    <h2>¿Por qué elegirnos?</h2>
+    <p>100% natural</p>
+    <p>Hecha a mano</p>
+    <p>Entrega a domicilio</p>
+  </section>
+
+  <footer>
+    <p>Escríbenos: granolacasera@correo.com</p>
+    <p>Hecho por: Lorena y [compañero]</p>
+  </footer>
+
+  <script>
+    function pedir() {
+      document.getElementById("mensaje").innerHTML = "¡Gracias por tu pedido! Pronto te contactaremos.";
+    }
+  </script>
+
+</body>
+</html>

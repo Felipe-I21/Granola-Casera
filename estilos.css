@@ -1,0 +1,42 @@
+html { scroll-behavior: smooth; }
+body {
+  font-family: Arial;
+  margin: 0;
+  text-align: center;
+}
+header, footer {
+  background-color: #3f4a2b;
+  color: white;
+  padding: 15px;
+}
+nav a {
+  color: white;
+  margin: 0 10px;
+}
+section { padding: 30px 20px; }
+.portada {
+  background-color: #f3e6c8;
+  padding: 50px 20px;
+}
+button, .boton {
+  display: inline-block;
+  background-color: #b4532a;
+  color: white;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 20px;
+  cursor: pointer;
+  text-decoration: none;
+}
+.fila {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+}
+.tarjeta {
+  width: 220px;
+  padding: 20px;
+  border: 2px solid #e3a82b;
+  border-radius: 12px;
+}
